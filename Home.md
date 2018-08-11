@@ -10,8 +10,8 @@ This repo contains:
 
 -**Services**: Each app will have a set of Services in the same package. The package should contain a Services.go file which contains custom Event/type definitions and individual files specific to each Service. As of this writing there is a functional Crawler app which contains 3 services.
 
--**Services_Example**: A txt file containing an example Service with explanations.
+-**Services_Example**: .txt files containing explanations and an example Services.go and custom Service files.
 
 -**JSON_Saver**: A package for saving/loading persistent data.
 
--**Utilities**: Contains utility functions
+-**Utilities**: Contains utility functions.
