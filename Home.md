@@ -14,7 +14,7 @@ This repo contains:
 
 -**Services_Example**: .txt files containing explanations and an example Services.go file and custom Service file.
 
---------------------------------------------------- Utilities ---------------------------------------------------
+-------------------------------------------------- Utilities --------------------------------------------------
 
 -**JSON_Saver**: A package for saving/loading persistent data.
 
