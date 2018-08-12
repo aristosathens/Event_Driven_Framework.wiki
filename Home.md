@@ -2,6 +2,8 @@ This is an event driven framework I created to complete my understanding of conc
 
 This repo contains:
 
+--------------------------------------------------- Framework ---------------------------------------------------
+
 -**Main.go**: Instantiates and runs the Framework.
 
 -**Framework**: An event listener and distributor. This takes an array of Services and runs them. It receives events from Services and redistributes them to other Services accordingly.
@@ -12,6 +14,17 @@ This repo contains:
 
 -**Services_Example**: .txt files containing explanations and an example Services.go file and custom Service file.
 
+--------------------------------------------------- Utilities ---------------------------------------------------
+
 -**JSON_Saver**: A package for saving/loading persistent data.
 
 -**Utilities**: Contains utility functions.
+
+
+--------------------------------------------------- Other ---------------------------------------------------
+
+These will likely be moved to another repo in the future.
+
+-**Alias_Generator**: Automates adding command line aliases. On first run, it creates a folder in the C:\ drive to hold .bat files, and creates an alias for itself. On subsequent runs, you can call:
+`$ alias myAlias myCommand`
+to set myAlias as a persistent alias for myCommand.
