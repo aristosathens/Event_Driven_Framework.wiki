@@ -4,7 +4,7 @@ This is an event driven framework I created to complete my understanding of conc
 
 -**Main.go**: Instantiates and runs the Framework.
 
--**Framework**: An event listener and distributor. This takes an array of Services and runs them. It receives events from Services and redistributes them to other Services as needed.
+-**Framework**: An event loop, listens for and distributes events to Services.
 
 -**Framework_Definitions**: Contains definitions for the Event type and for the Service type. Also contains methods that are common to all Services.
 
