@@ -1,21 +1,24 @@
-This is an event driven framework I created to complete my understanding of concurrent programming in Go. It contains "Services" which can be thought of as individual programs that accomplish specific tasks. For example, one project might contain a Web crawler service, an IO service, and a Menu management service. The Framework package manages the services.
+This is an event driven framework I created to complete my understanding of concurrent programming in Go. User defines Services by implementing Init(), Run(), and helper methods.
 
-This repo contains:
-
---------------------------------------------------- Framework ---------------------------------------------------
+## Framework
 
 -**Main.go**: Instantiates and runs the Framework.
 
--**Framework**: An event listener and distributor. This takes an array of Services and runs them. It receives events from Services and redistributes them to other Services accordingly.
+-**Framework**: An event listener and distributor. This takes an array of Services and runs them. It receives events from Services and redistributes them to other Services as needed.
 
 -**Framework_Definitions**: Contains definitions for the Event type and for the Service type. Also contains methods that are common to all Services.
 
--**Services**: Each app will have a set of Services in the same package. The package should contain a Services.go file which contains custom Event/type definitions and individual files specific to each Service. As of this writing there is a functional Crawler app which contains 3 services.
+## Services
 
--**Services_Example**: .txt files containing explanations and an example Services.go file and custom Service file.
+-**Services**: Each app will have a set of Services in the same package. The package should contain a Services.go file which contains custom Event/type definitions and individual files specific to each Service.
 
--------------------------------------------------- Utilities --------------------------------------------------
+-**Examples**: As of this writing there are a few example implementations of apps using the Framework. GIS_Services is a command line tool that lets the user choose data and ranges and maps it onto an image of the world. Use GIS_Services as a template. IO_Service and Menu_Service are ready to go services for getting command line input, output, and menu navigation.
+
+More details are available in the Services_Example folder.
+
+
+## Utilities
 
 -**JSON_Saver**: A package for saving/loading persistent data.
 
--**Utilities**: Contains utility functions.
+-**Utilities**: Contains misc utility functions.
