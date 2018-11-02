@@ -15,10 +15,3 @@ This is an event driven framework I created to complete my understanding of conc
 -**Examples**: As of this writing there are a few example implementations of apps using the Framework. GIS_Services is a command line tool that lets the user choose data and ranges and maps it onto an image of the world. Use GIS_Services as a template. IO_Service and Menu_Service are ready to go services for getting command line input, output, and menu navigation.
 
 More details are available in the Services_Example folder.
-
-
-## Utilities
-
--**JSON_Saver**: A package for saving/loading persistent data.
-
--**Utilities**: Contains misc utility functions.
